@@ -1,45 +1,50 @@
 # Wafaa & Salem — "After All This Time" ♡
 
-A short cinematic love film created from your reference photographs, your story, and your narration.
-Everything was generated and assembled in this workspace.
+This is the **photo-only revision** of the film. It replaces the earlier AI-generated scenes.
+**No AI-generated people or scenes are used.** Every visible person comes directly from the two original photographs supplied.
 
-## 🎬 Deliverables
+## Deliverables
 
-| File | What it is |
-|------|-----------|
-| `Wafaa_and_Salem.mp4` | **The finished film** — vertical 9:16 (1080×1920), ~1 min 22 sec, H.264 + AAC, 30 fps |
-| `Wafaa_and_Salem_arabic.srt` | Arabic (Lebanese) subtitles, time-aligned to the narration — drop into any editor |
-| `scenes/scene1.jpg … scene8.jpg` | The 8 photorealistic vertical scene stills (text-free, ready for your own titles) |
-| `audio/narration1.mp3 … narration8.mp3` | The 8 Lebanese-Arabic voice-over lines (warm female narrator) |
-| `assets/refs/` | Your two reference photos used to keep Wafaa & Salem's real identities |
-| `build/build_movie.py` | The reproducible build script (images + audio → final video) |
+| File | Description |
+|------|-------------|
+| `Wafaa_and_Salem.mp4` | Finished vertical film — 1080×1920 (9:16), about 1:22, 30 fps, H.264 video and stereo AAC audio |
+| `Wafaa_and_Salem_arabic.srt` | Lebanese Arabic subtitles, aligned to the narration |
+| `assets/originals/Salem_IMG-20261011-WA0436.jpg` | Salem's original photograph |
+| `assets/originals/Wafaa_IMG-20261011-WA0455.jpg` | Wafaa's original photograph |
+| `audio/narration1.mp3` … `narration8.mp3` | The eight Lebanese-Arabic voice-over lines |
+| `assets/fonts/` | Amiri Arabic fonts used for the titles and subtitles |
+| `build_photo_film.py` | Reproducible build script for the photo-only edit |
 
-## 🎞 Scene breakdown & timing
+The original photo filenames were also corrected: the man's photo is `WA0436`, and the woman's photo is `WA0455`.
 
-| # | Scene | Starts | Narration (Lebanese Arabic) |
-|---|-------|--------|------------------------------|
-| 1 | The Beginning — Salem leaves work, a relative introduces the idea of Wafaa | 0:00 | ما كنا منعرف إنو في حكاية ناطرتنا... |
-| 2 | The First Connection — the follow request is accepted | 0:08 | سالم اختار ينطر... وما استعجل... |
-| 3 | The Engagement — Valentine's Day, Feb 14, 2025 | 0:18 | وبـ 14 شباط 2025، بعيد الحب... |
-| 4 | The Distance — rain, old photographs, quiet sadness | 0:27 | بس الطريق ما كان دايماً سهل... |
-| 5 | The Longing — Wafaa at the window praying, Salem remembering | 0:36 | اشتقنا، تعبنا، ودعينا... |
-| 6 | The Reunion — golden sunset, tears of joy, holding hands | 0:45 | بس نحنا ما استسلمنا... إجت لحظة الفرج... |
-| 7 | Building Our Dream — walking through their future home | 0:57 | واليوم صرنا عم نحضّر بيتنا... |
-| 8 | The Dream Wedding — ivory dress & hijab, black suit, garden | 1:06 | ويمكن أحلى شي بالقصة... العمر كله سوا. |
-| — | Final title card | 1:15 | *Wafaa & Salem · Written by Faith, Sealed with Love · Together Forever ♡* |
+## Visual approach
 
-## ✅ What's preserved from your brief
-- **Real identities**: every scene was generated using your two reference photos so Wafaa and Salem keep their real faces, skin tones and features — no generic actors.
-- **Wafaa wears a hijab in every scene**, colors changing naturally (cream, red, grey, blue, beige, white, ivory).
-- **Salem** keeps his short dark hair and beard throughout.
-- **Vertical 9:16**, photorealistic cinematic look, smooth crossfade transitions, slow "Ken Burns" camera movement on every shot.
-- **Warm female Lebanese-Arabic narrator** on every scene.
-- **Soft instrumental bed** (fade-in / fade-out) under the narration.
-- **No random Arabic text inside the scenes** — clean frames so you can add titles/subtitles in editing (the `.srt` is provided).
+- Both source photographs are already vertical 9:16, so they can be used without cropping either person.
+- The film uses gentle zoom/pan, crossfades, chapter titles, and the exact Arabic narration as subtitles.
+- Two-person chapters place the two original photos side by side; the blurred background is only a composite of those same photos.
+- The final card includes both original photographs and the requested closing text.
+- No new clothing, faces, locations, or wedding scenes are invented. Because only two photographs were supplied, this is a cinematic photo slideshow rather than a film with eight newly photographed locations.
 
-## 🎛 To edit further
-- Add the subtitles: import `Wafaa_and_Salem_arabic.srt` into CapCut / Premiere / InShot.
-- Swap or reorder scenes: the individual `scenes/*.jpg` and `audio/*.mp3` are separated for easy re-editing.
-- Rebuild the whole film: `python3 movie/build/build_movie.py`.
+## Chapters
 
-*Created with love for Wafaa & Salem — written by Faith, sealed with love. ♡*
+| # | Chapter title | Visual source |
+|---|---------------|---------------|
+| 1 | البداية | Salem's original photo |
+| 2 | أول خطوة | Wafaa's original photo |
+| 3 | الخطوبة · 14 شباط 2025 | Both original photos side by side |
+| 4 | المسافة | Wafaa's original photo |
+| 5 | الاشتياق | Salem's original photo |
+| 6 | اللقاء | Both original photos side by side |
+| 7 | بيت أحلامنا | Wafaa's original photo |
+| 8 | حفل العمر | Both original photos side by side |
+| — | Closing card | Both original photos + “Wafaa & Salem / Written by Faith, Sealed with Love / Together Forever ♡” |
+
+## Rebuild
+
+```bash
+python3 movie/build_photo_film.py
+```
+
+The script uses the included original photos, narration tracks, and Arabic fonts. It creates temporary files in `movie/build_real/`, which can be deleted after rendering. The final film and `.srt` are written directly into `movie/`.
+
+*Written by Faith, sealed with love. ♡*
