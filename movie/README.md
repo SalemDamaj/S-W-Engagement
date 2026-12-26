@@ -20,7 +20,7 @@ This is the **cinematic composite revision** of the film. It replaces both the e
 
 ## Visual approach
 
-- The original photos are used to create cutouts of Salem and Wafaa. Their faces, hair, clothing, skin tones and poses come from those photos rather than from generated look-alikes.
+- The cutout masks are used only for background removal. The visible people use the **original photo pixels**, including their real faces, hair, clothing, skin tones and poses — not AI-edited or generated look-alike faces.
 - The cutouts are composited into eight empty cinematic backgrounds with gentle zoom/pan and crossfades.
 - Arabic chapter titles and the exact narration are included as subtitles.
 - The closing card includes both photo-derived cutouts and the requested text.
