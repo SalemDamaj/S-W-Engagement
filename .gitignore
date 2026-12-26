@@ -3,3 +3,5 @@ Thumbs.db
 node_modules/
 *.log
 movie/build_real/
+movie/build_cinematic/
+__pycache__/
